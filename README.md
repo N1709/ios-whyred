@@ -2,6 +2,24 @@
 
 **Apple's iOS 16 on a Redmi Note 5 / Note 5 Pro.**
 
+<div align="center">
+  <table>
+    <tr>
+      <th align="center">Boot Logo</th>
+      <th align="center">Lock Screen</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <img width="360" alt="Booo Logo" src="https://github.com/user-attachments/assets/47c8d97b-3aa8-4117-8724-4a2c6b5a5143" />
+      </td>
+      <td align="center">
+        <img width="360" alt="Lock Screen" src="https://github.com/user-attachments/assets/5f550d27-ced4-4f6c-bcad-595a2f3c0588" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+
 A port of XNU 8796 (`xnu-8796.141.3`) to the Xiaomi Redmi Note 5
 (`whyred`, Qualcomm SDM636), running the unmodified iOS 16.7.16 (20H392)
 userland of the iPhone X: launchd, backboardd, SpringBoard.
